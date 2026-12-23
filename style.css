@@ -1,0 +1,250 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+    color: #263445;
+}
+header {
+    background: #315b8a;
+    color: white;
+    padding: 22px 5%;
+}
+.header-content {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+header h1 {
+    margin: 0 0 7px;
+    font-size: 27px;
+}
+header p {
+    margin: 0;
+    color: #e2eaf4;
+}
+.theme-button {
+    background: #24466d;
+}
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.summary-card, .form-section, .list-section {
+    background: white;
+    border-radius: 8px;
+    padding: 19px;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.06);
+}
+.summary-card {
+    border-top: 4px solid #315b8a;
+}
+.summary-card:nth-child(2) {
+    border-top-color: #c85b5b;
+}
+.summary-card:nth-child(3) {
+    border-top-color: #39916b;
+}
+.card-name {
+    color: #657386;
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+.summary-card h2 {
+    margin: 0;
+    font-size: 24px;
+}
+.form-section, .list-section {
+    margin-bottom: 20px;
+}
+h2 {
+    margin-top: 0;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px 16px;
+}
+form label, .filters label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd3de;
+    border-radius: 5px;
+    background: white;
+    font-size: 14px;
+    color: #263445;
+}
+input:focus, select:focus {
+    outline: 2px solid #a7c5e6;
+    border-color: #315b8a;
+}
+button {
+    border: 0;
+    border-radius: 5px;
+    padding: 10px 15px;
+    background: #315b8a;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background: #24466d;
+}
+button:focus {
+    outline: 2px solid #172f4b;
+    outline-offset: 2px;
+}
+.form-buttons {
+    display: flex;
+    gap: 9px;
+}
+.cancel-button {
+    background: #737d89;
+}
+.error {
+    color: #c43b3b;
+    min-height: 17px;
+    margin: 8px 0;
+    font-size: 14px;
+}
+.list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.list-heading h2 {
+    margin-bottom: 0;
+}
+.filters {
+    display: flex;
+    gap: 10px;
+}
+.filters div {
+    min-width: 120px;
+}
+.filters input, .filters select {
+    padding: 8px;
+}
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 4px;
+    border-bottom: 1px solid #e5e9ef;
+}
+.transaction:last-child {
+    border-bottom: 0;
+}
+.transaction-info strong {
+    font-size: 15px;
+}
+.transaction-info p {
+    margin: 5px 0;
+    color: #687587;
+    font-size: 13px;
+}
+.income-amount {
+    color: #258451;
+    font-weight: bold;
+}
+.expense-amount {
+    color: #c04444;
+    font-weight: bold;
+}
+.transaction-actions {
+    display: flex;
+    gap: 7px;
+}
+.transaction-actions button {
+    padding: 7px 10px;
+    font-size: 13px;
+}
+.delete-button {
+    background: #c04444;
+}
+.delete-button:hover {
+    background: #a93232;
+}
+.empty-message {
+    text-align: center;
+    color: #687587;
+    padding: 20px 5px;
+}
+footer {
+    text-align: center;
+    color: #758092;
+    padding: 10px;
+    font-size: 13px;
+}
+body.dark {
+    background: #202936;
+    color: #edf1f5;
+}
+body.dark .summary-card,
+body.dark .form-section,
+body.dark .list-section {
+    background: #2d3948;
+}
+body.dark .card-name,
+body.dark .transaction-info p,
+body.dark .empty-message {
+    color: #c0cad6;
+}
+body.dark input, body.dark select {
+    background: #202936;
+    color: white;
+    border-color: #566477;
+}
+body.dark .transaction {
+    border-bottom-color: #465365;
+}
+body.dark footer {
+    color: #c0cad6;
+}
+@media (max-width: 700px) {
+    main {
+        width: 94%;
+    }
+    .summary {
+        grid-template-columns: 1fr;
+    }
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .list-heading {
+        flex-direction: column;
+    }
+    .filters {
+        width: 100%;
+        flex-direction: column;
+    }
+    .filters div {
+        width: 100%;
+    }
+    .transaction {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .header-content {
+        align-items: flex-start;
+    }
+}
